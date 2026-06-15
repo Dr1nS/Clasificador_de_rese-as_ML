@@ -1,0 +1,110 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #FCEFF5;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 640px;
+  box-shadow: 0 4px 24px rgba(239,169,194,0.18);
+}
+
+h1 {
+  font-size: 1.6rem;
+  color: #5A3D4D;
+  margin-bottom: 8px;
+}
+
+.lead {
+  color: #8D6A7C;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  border: 1.5px solid #EFA9C2;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #5A3D4D;
+  background: #FFF9FC;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s;
+}
+textarea:focus { border-color: #D980A2; }
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+button {
+  background: #EFA9C2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover { background: #D980A2; }
+button:disabled { opacity: 0.6; cursor: default; }
+
+.spinner {
+  width: 24px; height: 24px;
+  border: 3px solid #EFA9C2;
+  border-top-color: #D980A2;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.hidden { display: none !important; }
+
+.resultado {
+  margin-top: 24px;
+  background: #FFF6FA;
+  border-radius: 10px;
+  padding: 20px 18px;
+}
+
+.resultado-emoji {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #5A3D4D;
+  margin-bottom: 14px;
+}
+
+.fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #F5DDE9;
+}
+.fila:last-child { border-bottom: none; }
+
+.label { color: #8D6A7C; font-size: 0.9rem; }
+.valor { color: #5A3D4D; font-weight: 600; }
+
+.tip {
+  margin-top: 20px;
+  color: #8D6A7C;
+  font-size: 0.85rem;
+}

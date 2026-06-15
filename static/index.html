@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Clasificador de Reseñas</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="card">
+    <h1>Clasificador de Reseñas</h1>
+    <p class="lead">Escribe una reseña y descubre si el sentimiento es <strong>positivo</strong> o <strong>negativo</strong>.</p>
+
+    <textarea id="texto" placeholder="Escribe aquí tu reseña..." rows="5"></textarea>
+
+    <div class="actions">
+      <button id="analizar">Analizar reseña</button>
+      <div id="spinner" class="spinner hidden"></div>
+    </div>
+
+    <section id="resultado" class="resultado hidden">
+      <div class="resultado-emoji" id="emoji"></div>
+      <div class="fila">
+        <span class="label">Confianza positivo</span>
+        <span id="conf-positivo" class="valor"></span>
+      </div>
+      <div class="fila">
+        <span class="label">Confianza negativo</span>
+        <span id="conf-negativo" class="valor"></span>
+      </div>
+    </section>
+
+    <p class="tip">Tip: prueba frases como <em>"Me encantó, excelente película"</em> o <em>"Fue terrible y aburrida"</em>.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
